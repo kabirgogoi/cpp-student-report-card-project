@@ -1,0 +1,34 @@
+# depslib dependency file v1.0
+1757525543 source:f:\school\xii\cpp-projects-2025\studentreportcard\main.cpp
+	<iostream>
+	"Student.h"
+	"Subject.h"
+	"StudentDB.h"
+
+1757521780 f:\school\xii\cpp-projects-2025\studentreportcard\include\subject.h
+
+1757524650 source:f:\school\xii\cpp-projects-2025\studentreportcard\src\subject.cpp
+	<iostream>
+	<cstring>
+	<iomanip>
+	"Subject.h"
+
+1757524730 source:f:\school\xii\cpp-projects-2025\studentreportcard\src\student.cpp
+	<iostream>
+	<cstring>
+	<iomanip>
+	"Student.h"
+
+1757523316 f:\school\xii\cpp-projects-2025\studentreportcard\include\student.h
+	"Subject.h"
+
+1757524408 source:f:\school\xii\cpp-projects-2025\studentreportcard\src\studentdb.cpp
+	<iostream>
+	<cstdio>
+	<iomanip>
+	"StudentDB.h"
+
+1757522982 f:\school\xii\cpp-projects-2025\studentreportcard\include\studentdb.h
+	"Student.h"
+	<fstream>
+
